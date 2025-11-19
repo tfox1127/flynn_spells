@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flynn's Spelling Bee Practice</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>⚡ Flynn's Spelling Bee Practice ⚡</h1>
+
+        <!-- Tab Navigation -->
+        <div class="tabs">
+            <button class="tab-button active" onclick="showTab('practice')">Practice</button>
+            <button class="tab-button" onclick="showTab('manage')">Manage Words</button>
+        </div>
+
+        <!-- Practice Tab -->
+        <div id="practice-tab" class="tab-content active">
+            <div class="practice-area">
+                <div id="feedback-area" class="feedback-area">
+                    <p class="instruction">Click "Next Word" to start!</p>
+                </div>
+
+                <div id="word-display" class="word-display hidden">
+                    <h2 id="current-word"></h2>
+                    <p id="word-definition"></p>
+                </div>
+
+                <div class="controls">
+                    <button id="next-word-btn" class="btn btn-primary" onclick="nextWord()">Next Word</button>
+                    <button id="hear-again-btn" class="btn btn-secondary hidden" onclick="speakWord()">🔊 Hear Again</button>
+                </div>
+
+                <div id="spelling-input-area" class="spelling-input hidden">
+                    <input type="text" id="spelling-input" placeholder="Type the word here..." autocomplete="off">
+                    <button class="btn btn-primary" onclick="checkSpelling()">Check</button>
+                </div>
+
+                <div id="result-area" class="result-area hidden">
+                    <img id="pikachu-img" src="" alt="Pikachu">
+                    <p id="result-message"></p>
+                    <button id="try-again-btn" class="btn btn-secondary hidden" onclick="tryAgain()">Try Again</button>
+                    <button id="next-after-correct-btn" class="btn btn-primary hidden" onclick="nextWord()">Next Word</button>
+                </div>
+
+                <div class="stats">
+                    <p>Correct: <span id="correct-count">0</span> | Attempts: <span id="attempt-count">0</span></p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Manage Words Tab -->
+        <div id="manage-tab" class="tab-content">
+            <div class="manage-area">
+                <h2>Add New Word</h2>
+                <div class="form-group">
+                    <label for="new-word">Word:</label>
+                    <input type="text" id="new-word" placeholder="Enter word">
+                </div>
+                <div class="form-group">
+                    <label for="new-definition">Definition:</label>
+                    <textarea id="new-definition" placeholder="Enter definition"></textarea>
+                </div>
+                <button class="btn btn-primary" onclick="addWord()">Add Word</button>
+
+                <h2>Word List</h2>
+                <div id="word-list" class="word-list"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

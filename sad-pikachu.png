@@ -1,0 +1,32 @@
+<svg width="300" height="300" xmlns="http://www.w3.org/2000/svg">
+  <!-- Sad Pikachu placeholder -->
+  <rect width="300" height="300" fill="#FFD700" rx="20"/>
+
+  <!-- Face -->
+  <circle cx="150" cy="150" r="100" fill="#FFEB3B"/>
+
+  <!-- Ears (droopy) -->
+  <polygon points="100,70 70,30 110,60" fill="#333"/>
+  <polygon points="200,70 230,30 190,60" fill="#333"/>
+
+  <!-- Eyes (sad) -->
+  <circle cx="120" cy="135" r="10" fill="#000"/>
+  <circle cx="180" cy="135" r="10" fill="#000"/>
+  <line x1="115" y1="130" x2="125" y2="125" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+  <line x1="175" y1="130" x2="185" y2="125" stroke="#000" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Cheeks -->
+  <circle cx="90" cy="155" r="15" fill="#FF6B6B" opacity="0.4"/>
+  <circle cx="210" cy="155" r="15" fill="#FF6B6B" opacity="0.4"/>
+
+  <!-- Sad mouth -->
+  <path d="M 120 180 Q 150 170 180 180" stroke="#000" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- Tear -->
+  <ellipse cx="185" cy="150" rx="4" ry="8" fill="#4FC3F7"/>
+
+  <!-- Lightning bolt tail -->
+  <polygon points="165,240 175,220 170,220 180,200 160,215 165,215" fill="#8B4513"/>
+
+  <text x="150" y="280" text-anchor="middle" font-size="24" fill="#333" font-weight="bold">Try Again!</text>
+</svg>
